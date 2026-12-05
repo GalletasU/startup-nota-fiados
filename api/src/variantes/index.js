@@ -5,7 +5,7 @@
 // agrégalo aquí y crea su tabla en Supabase (mira db/ para ver cómo).
 
 const variantes = {
-  agendaya: require("./agendaya"),
+  agendaya: require("./fiados"),
   antojo: require("./antojo"),
   parcero: require("./parcero"),
   huellitas: require("./huellitas"),
